@@ -1,0 +1,40 @@
+flowchart TB
+
+    subgraph ING["DOCUMENT INGESTION PIPELINE"]
+        A["Official Python Documentation"]
+        B["Document Collection"]
+        C["Text Extraction"]
+        D["Text Cleaning"]
+        E["Duplicate Detection"]
+        F["Text Chunking"]
+        G["Metadata Preservation"]
+        H["Embedding Generation"]
+        V[("ChromaDB Vector Store")]
+
+        A --> B --> C --> D --> E --> F --> G --> H --> V
+    end
+
+    subgraph QUERY["USER QUERY PROCESSING"]
+        U["User Question"]
+        UI["Streamlit Interface"]
+        CACHE["Exact and Semantic Cache"]
+        METHOD["Search Method Selection"]
+        RET["Semantic / BM25 / Hybrid Retrieval"]
+        RANK["Result Ranking"]
+        CTX["Retrieved Context"]
+        CHECK["Context Relevance Check"]
+        LLM["Google Gemini"]
+        ANS["Answer with Source Citations"]
+
+        U --> UI --> CACHE
+        CACHE -->|"Cache Miss"| METHOD
+        METHOD --> RET
+        RET --> RANK --> CTX --> CHECK
+        CHECK -->|"Sufficient Context"| LLM
+        CHECK -->|"Insufficient Context"| ANS
+        LLM --> ANS
+        ANS --> UI
+        CACHE -->|"Cache Hit"| ANS
+    end
+
+    V --> RET

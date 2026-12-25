@@ -1,0 +1,30 @@
+flowchart TD
+
+    A["User Opens Cognify AI"] --> B["Streamlit Interface"]
+    B --> C["Enter Question"]
+    C --> D["Check Response Cache"]
+
+    D --> E{"Cache Hit?"}
+
+    E -->|"Yes"| F["Return Cached Answer"]
+    E -->|"No"| G["Select Retrieval Method"]
+
+    G --> H["Semantic / BM25 / Hybrid Search"]
+    H --> I["Retrieve Relevant Document Chunks"]
+    I --> J["Rank Search Results"]
+    J --> K["Check Context Relevance"]
+
+    K --> L{"Sufficient Context?"}
+
+    L -->|"No"| M["Return Insufficient Context Response"]
+    L -->|"Yes"| N["Build LLM Prompt"]
+
+    N --> O["Google Gemini Answer Generation"]
+    O --> P["Generate Answer with Citations"]
+    P --> Q["Store Successful Response in Cache"]
+
+    Q --> R["Display Answer and Sources"]
+    F --> R
+    M --> R
+
+    R --> S["User Views Result"]

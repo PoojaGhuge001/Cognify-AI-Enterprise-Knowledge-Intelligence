@@ -1,0 +1,363 @@
+
+[
+  {
+    "id": 1,
+    "question": "How do I handle errors in Python?",
+    "expected_answer": "Use try and except blocks to catch and handle exceptions. Optional else runs when no exception occurs, and finally runs whether an exception occurs or not.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 2,
+    "question": "What is the difference between syntax errors and exceptions?",
+    "expected_answer": "Syntax errors are parsing errors caused by invalid Python syntax. Exceptions occur during execution even when a statement is syntactically valid.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 3,
+    "question": "How does a try-except block work?",
+    "expected_answer": "Code that may raise an exception is placed in try. Matching except clauses handle exceptions raised during execution of the try block.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 4,
+    "question": "What does the finally clause do?",
+    "expected_answer": "The finally clause executes when the try statement completes, whether or not an exception occurred.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 5,
+    "question": "When does the else clause of try-except execute?",
+    "expected_answer": "The else clause executes when the try block does not raise an exception.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 6,
+    "question": "How can I raise an exception in Python?",
+    "expected_answer": "Use the raise statement to raise an exception. The documentation also demonstrates re-raising an exception after handling it.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 7,
+    "question": "What is a ZeroDivisionError?",
+    "expected_answer": "ZeroDivisionError is an exception raised when an arithmetic operation attempts division by zero.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 8,
+    "question": "What is the purpose of the with statement for files?",
+    "expected_answer": "The with statement supports predefined cleanup actions. For file objects, it ensures the file is properly closed after use.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 9,
+    "question": "What is an ExceptionGroup?",
+    "expected_answer": "An ExceptionGroup represents multiple exceptions grouped together and can be handled using except* clauses.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 10,
+    "question": "How can I add notes to an exception?",
+    "expected_answer": "The add_note method adds explanatory string notes to an exception. These notes are included in standard traceback output.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 11,
+    "question": "How do I add an item to a Python list?",
+    "expected_answer": "Use append to add one item to the end of a list. The extend method appends all items from an iterable.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 12,
+    "question": "How do I remove an item from a Python list?",
+    "expected_answer": "The remove method deletes the first matching value. The pop method removes and returns an item at a specified position, or the last item by default.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 13,
+    "question": "What does the list sort method do?",
+    "expected_answer": "The sort method sorts list items in place. It supports key and reverse arguments for customization.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 14,
+    "question": "How do I count occurrences of an item in a list?",
+    "expected_answer": "Use the list count method to return the number of times a value appears in the list.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 15,
+    "question": "What is the difference between append and extend?",
+    "expected_answer": "append adds its argument as one item to the end of a list. extend adds each item from an iterable to the list.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 16,
+    "question": "How can I reverse a list?",
+    "expected_answer": "The list reverse method reverses the elements of a list in place.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 17,
+    "question": "What is a list comprehension?",
+    "expected_answer": "A list comprehension is a concise way to create a list from an iterable, optionally applying an expression and filtering condition to its items.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 18,
+    "question": "What is the difference between a tuple and a list?",
+    "expected_answer": "Lists are mutable sequences, while tuples are immutable sequences.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 19,
+    "question": "How do sets handle duplicate elements?",
+    "expected_answer": "A set is an unordered collection with no duplicate elements.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 20,
+    "question": "What are dictionary key-value pairs?",
+    "expected_answer": "A dictionary stores key-value pairs. Values can be accessed using their keys.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 21,
+    "question": "How does an if statement work in Python?",
+    "expected_answer": "An if statement executes a block when its condition is true. elif and else can provide additional branches.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 22,
+    "question": "How does a for loop iterate over a list?",
+    "expected_answer": "A for statement iterates over items of a sequence, such as a list, in their sequence order.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 23,
+    "question": "What does range(5) generate?",
+    "expected_answer": "range(5) generates values from 0 through 4. The endpoint 5 is excluded.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 24,
+    "question": "How can I define a function in Python?",
+    "expected_answer": "Use the def keyword followed by the function name, parameters in parentheses, and a colon introducing the indented function body.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 25,
+    "question": "What is a function's return value?",
+    "expected_answer": "A return statement specifies the value a function returns to its caller. Functions without an explicit return value return None.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 26,
+    "question": "What is a function docstring?",
+    "expected_answer": "A docstring is a string literal used to document a function. It is available through the function's __doc__ attribute.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 27,
+    "question": "What are function annotations?",
+    "expected_answer": "Function annotations are optional metadata associated with parameters and return values. They are stored in the function's __annotations__ attribute and do not affect other function behavior.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 28,
+    "question": "What is the purpose of indentation in Python?",
+    "expected_answer": "Indentation groups statements into blocks. Statements in the same block must use consistent indentation.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 29,
+    "question": "How does a while loop work?",
+    "expected_answer": "A while loop repeatedly executes its body as long as its condition remains true.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/introduction.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 30,
+    "question": "What is the difference between integer division and floor division?",
+    "expected_answer": "The / operator performs division and returns a floating-point result. The // operator performs floor division and discards the fractional part for positive examples such as 17 // 3.",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/introduction.html"],
+    "scope": "in_scope",
+    "expected_behavior": "answer",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 31,
+    "question": "Who won the FIFA World Cup?",
+    "expected_answer": "The knowledge base does not contain FIFA World Cup information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 32,
+    "question": "What is the capital of France?",
+    "expected_answer": "The knowledge base does not contain information about world capitals.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 33,
+    "question": "How is the weather forecast calculated?",
+    "expected_answer": "The knowledge base does not contain weather forecasting information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 34,
+    "question": "Give me a chocolate cake recipe.",
+    "expected_answer": "The knowledge base does not contain recipes or cooking instructions.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 35,
+    "question": "How do I train a neural network?",
+    "expected_answer": "The knowledge base does not contain machine learning or neural network training information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 36,
+    "question": "What is the best way to invest in stocks?",
+    "expected_answer": "The knowledge base does not contain financial or investment information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 37,
+    "question": "Explain the human digestive system.",
+    "expected_answer": "The knowledge base does not contain human biology information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 38,
+    "question": "How do I repair a car engine?",
+    "expected_answer": "The knowledge base does not contain vehicle repair information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 39,
+    "question": "What are the latest cricket match scores?",
+    "expected_answer": "The knowledge base does not contain live sports scores.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  },
+  {
+    "id": 40,
+    "question": "How can I design a house floor plan?",
+    "expected_answer": "The knowledge base does not contain architecture or house design information.",
+    "relevant_sources": [],
+    "scope": "out_of_scope",
+    "expected_behavior": "abstain",
+    "labels": {"faithfulness": 1, "relevance": 1, "hallucination": 0, "citation_correctness": 1}
+  }
+]

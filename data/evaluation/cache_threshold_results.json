@@ -1,0 +1,347 @@
+{
+    "experiment": "Semantic Cache Threshold Comparison",
+    "model": "all-MiniLM-L6-v2",
+    "dataset_size": 30,
+    "thresholds_tested": [
+        0.65,
+        0.68,
+        0.7,
+        0.72,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+    ],
+    "results": [
+        {
+            "threshold": 0.65,
+            "true_positive": 15,
+            "false_positive": 5,
+            "true_negative": 10,
+            "false_negative": 0,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1_score": 0.8571,
+            "accuracy": 0.8333,
+            "false_hit_rate": 0.3333,
+            "cache_hit_rate": 0.6667
+        },
+        {
+            "threshold": 0.68,
+            "true_positive": 15,
+            "false_positive": 4,
+            "true_negative": 11,
+            "false_negative": 0,
+            "precision": 0.7895,
+            "recall": 1.0,
+            "f1_score": 0.8824,
+            "accuracy": 0.8667,
+            "false_hit_rate": 0.2667,
+            "cache_hit_rate": 0.6333
+        },
+        {
+            "threshold": 0.7,
+            "true_positive": 14,
+            "false_positive": 2,
+            "true_negative": 13,
+            "false_negative": 1,
+            "precision": 0.875,
+            "recall": 0.9333,
+            "f1_score": 0.9032,
+            "accuracy": 0.9,
+            "false_hit_rate": 0.1333,
+            "cache_hit_rate": 0.5333
+        },
+        {
+            "threshold": 0.72,
+            "true_positive": 14,
+            "false_positive": 0,
+            "true_negative": 15,
+            "false_negative": 1,
+            "precision": 1.0,
+            "recall": 0.9333,
+            "f1_score": 0.9655,
+            "accuracy": 0.9667,
+            "false_hit_rate": 0.0,
+            "cache_hit_rate": 0.4667
+        },
+        {
+            "threshold": 0.75,
+            "true_positive": 13,
+            "false_positive": 0,
+            "true_negative": 15,
+            "false_negative": 2,
+            "precision": 1.0,
+            "recall": 0.8667,
+            "f1_score": 0.9286,
+            "accuracy": 0.9333,
+            "false_hit_rate": 0.0,
+            "cache_hit_rate": 0.4333
+        },
+        {
+            "threshold": 0.8,
+            "true_positive": 12,
+            "false_positive": 0,
+            "true_negative": 15,
+            "false_negative": 3,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1_score": 0.8889,
+            "accuracy": 0.9,
+            "false_hit_rate": 0.0,
+            "cache_hit_rate": 0.4
+        },
+        {
+            "threshold": 0.85,
+            "true_positive": 8,
+            "false_positive": 0,
+            "true_negative": 15,
+            "false_negative": 7,
+            "precision": 1.0,
+            "recall": 0.5333,
+            "f1_score": 0.6957,
+            "accuracy": 0.7667,
+            "false_hit_rate": 0.0,
+            "cache_hit_rate": 0.2667
+        },
+        {
+            "threshold": 0.9,
+            "true_positive": 5,
+            "false_positive": 0,
+            "true_negative": 15,
+            "false_negative": 10,
+            "precision": 1.0,
+            "recall": 0.3333,
+            "f1_score": 0.5,
+            "accuracy": 0.6667,
+            "false_hit_rate": 0.0,
+            "cache_hit_rate": 0.1667
+        },
+        {
+            "threshold": 0.95,
+            "true_positive": 2,
+            "false_positive": 0,
+            "true_negative": 15,
+            "false_negative": 13,
+            "precision": 1.0,
+            "recall": 0.1333,
+            "f1_score": 0.2353,
+            "accuracy": 0.5667,
+            "false_hit_rate": 0.0,
+            "cache_hit_rate": 0.0667
+        }
+    ],
+    "pair_details": [
+        {
+            "id": 1,
+            "cached_question": "How do I handle errors in Python?",
+            "new_question": "How can I handle exceptions in Python?",
+            "expected_hit": true,
+            "similarity": 0.8231
+        },
+        {
+            "id": 2,
+            "cached_question": "What is a Python list?",
+            "new_question": "Explain lists in Python.",
+            "expected_hit": true,
+            "similarity": 0.8169
+        },
+        {
+            "id": 3,
+            "cached_question": "How do Python dictionaries work?",
+            "new_question": "Explain how dictionaries work in Python.",
+            "expected_hit": true,
+            "similarity": 0.971
+        },
+        {
+            "id": 4,
+            "cached_question": "What is a tuple in Python?",
+            "new_question": "Explain Python tuples.",
+            "expected_hit": true,
+            "similarity": 0.8617
+        },
+        {
+            "id": 5,
+            "cached_question": "How do I create a set in Python?",
+            "new_question": "How can I make a set in Python?",
+            "expected_hit": true,
+            "similarity": 0.977
+        },
+        {
+            "id": 6,
+            "cached_question": "How does a for loop work in Python?",
+            "new_question": "Explain Python for loops.",
+            "expected_hit": true,
+            "similarity": 0.903
+        },
+        {
+            "id": 7,
+            "cached_question": "What is the purpose of the range function?",
+            "new_question": "How is range() used in Python?",
+            "expected_hit": true,
+            "similarity": 0.7651
+        },
+        {
+            "id": 8,
+            "cached_question": "How do I define a function in Python?",
+            "new_question": "How can I create functions in Python?",
+            "expected_hit": true,
+            "similarity": 0.8583
+        },
+        {
+            "id": 9,
+            "cached_question": "What are Python docstrings?",
+            "new_question": "Explain docstrings in Python.",
+            "expected_hit": true,
+            "similarity": 0.9232
+        },
+        {
+            "id": 10,
+            "cached_question": "What is indentation in Python?",
+            "new_question": "Why is indentation important in Python?",
+            "expected_hit": true,
+            "similarity": 0.9084
+        },
+        {
+            "id": 11,
+            "cached_question": "How does a while loop work?",
+            "new_question": "Explain while loops in Python.",
+            "expected_hit": true,
+            "similarity": 0.8227
+        },
+        {
+            "id": 12,
+            "cached_question": "What is integer division in Python?",
+            "new_question": "Explain floor division in Python.",
+            "expected_hit": true,
+            "similarity": 0.7283
+        },
+        {
+            "id": 13,
+            "cached_question": "How do if statements work in Python?",
+            "new_question": "Explain conditional statements in Python.",
+            "expected_hit": true,
+            "similarity": 0.8665
+        },
+        {
+            "id": 14,
+            "cached_question": "What is the difference between lists and tuples?",
+            "new_question": "Compare Python lists with tuples.",
+            "expected_hit": true,
+            "similarity": 0.6936
+        },
+        {
+            "id": 15,
+            "cached_question": "How can I add items to a Python list?",
+            "new_question": "How do I append elements to a list in Python?",
+            "expected_hit": true,
+            "similarity": 0.8389
+        },
+        {
+            "id": 16,
+            "cached_question": "What is a Python list?",
+            "new_question": "How do I sort a Python list?",
+            "expected_hit": false,
+            "similarity": 0.6232
+        },
+        {
+            "id": 17,
+            "cached_question": "How do Python dictionaries work?",
+            "new_question": "How do I merge two Python dictionaries?",
+            "expected_hit": false,
+            "similarity": 0.6437
+        },
+        {
+            "id": 18,
+            "cached_question": "What is a tuple in Python?",
+            "new_question": "How can I convert a tuple into a list?",
+            "expected_hit": false,
+            "similarity": 0.7116
+        },
+        {
+            "id": 19,
+            "cached_question": "How do I create a set in Python?",
+            "new_question": "How do I find the intersection of two sets?",
+            "expected_hit": false,
+            "similarity": 0.3768
+        },
+        {
+            "id": 20,
+            "cached_question": "How does a for loop work in Python?",
+            "new_question": "How can I stop a for loop early?",
+            "expected_hit": false,
+            "similarity": 0.4852
+        },
+        {
+            "id": 21,
+            "cached_question": "What is the purpose of the range function?",
+            "new_question": "How do I generate random numbers in Python?",
+            "expected_hit": false,
+            "similarity": 0.108
+        },
+        {
+            "id": 22,
+            "cached_question": "How do I define a function in Python?",
+            "new_question": "How do I pass arguments to a Python function?",
+            "expected_hit": false,
+            "similarity": 0.701
+        },
+        {
+            "id": 23,
+            "cached_question": "What are Python docstrings?",
+            "new_question": "How do I access a function's docstring?",
+            "expected_hit": false,
+            "similarity": 0.5892
+        },
+        {
+            "id": 24,
+            "cached_question": "What is indentation in Python?",
+            "new_question": "How do I fix an IndentationError?",
+            "expected_hit": false,
+            "similarity": 0.6146
+        },
+        {
+            "id": 25,
+            "cached_question": "How does a while loop work?",
+            "new_question": "How can I avoid an infinite while loop?",
+            "expected_hit": false,
+            "similarity": 0.6585
+        },
+        {
+            "id": 26,
+            "cached_question": "What is integer division in Python?",
+            "new_question": "How do I calculate the remainder in Python?",
+            "expected_hit": false,
+            "similarity": 0.6333
+        },
+        {
+            "id": 27,
+            "cached_question": "How do if statements work in Python?",
+            "new_question": "How do I write multiple conditions in an if statement?",
+            "expected_hit": false,
+            "similarity": 0.61
+        },
+        {
+            "id": 28,
+            "cached_question": "What is the difference between lists and tuples?",
+            "new_question": "How do I convert a list into a tuple?",
+            "expected_hit": false,
+            "similarity": 0.6984
+        },
+        {
+            "id": 29,
+            "cached_question": "How can I add items to a Python list?",
+            "new_question": "How do I remove items from a Python list?",
+            "expected_hit": false,
+            "similarity": 0.6495
+        },
+        {
+            "id": 30,
+            "cached_question": "How do I handle errors in Python?",
+            "new_question": "How do I create a custom exception in Python?",
+            "expected_hit": false,
+            "similarity": 0.6926
+        }
+    ]
+}

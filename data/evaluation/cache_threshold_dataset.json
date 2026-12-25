@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "cached_question": "How do I handle errors in Python?",
+        "new_question": "How can I handle exceptions in Python?",
+        "should_hit": true
+    },
+    {
+        "id": 2,
+        "cached_question": "What is a Python list?",
+        "new_question": "Explain lists in Python.",
+        "should_hit": true
+    },
+    {
+        "id": 3,
+        "cached_question": "How do Python dictionaries work?",
+        "new_question": "Explain how dictionaries work in Python.",
+        "should_hit": true
+    },
+    {
+        "id": 4,
+        "cached_question": "What is a tuple in Python?",
+        "new_question": "Explain Python tuples.",
+        "should_hit": true
+    },
+    {
+        "id": 5,
+        "cached_question": "How do I create a set in Python?",
+        "new_question": "How can I make a set in Python?",
+        "should_hit": true
+    },
+    {
+        "id": 6,
+        "cached_question": "How does a for loop work in Python?",
+        "new_question": "Explain Python for loops.",
+        "should_hit": true
+    },
+    {
+        "id": 7,
+        "cached_question": "What is the purpose of the range function?",
+        "new_question": "How is range() used in Python?",
+        "should_hit": true
+    },
+    {
+        "id": 8,
+        "cached_question": "How do I define a function in Python?",
+        "new_question": "How can I create functions in Python?",
+        "should_hit": true
+    },
+    {
+        "id": 9,
+        "cached_question": "What are Python docstrings?",
+        "new_question": "Explain docstrings in Python.",
+        "should_hit": true
+    },
+    {
+        "id": 10,
+        "cached_question": "What is indentation in Python?",
+        "new_question": "Why is indentation important in Python?",
+        "should_hit": true
+    },
+    {
+        "id": 11,
+        "cached_question": "How does a while loop work?",
+        "new_question": "Explain while loops in Python.",
+        "should_hit": true
+    },
+    {
+        "id": 12,
+        "cached_question": "What is integer division in Python?",
+        "new_question": "Explain floor division in Python.",
+        "should_hit": true
+    },
+    {
+        "id": 13,
+        "cached_question": "How do if statements work in Python?",
+        "new_question": "Explain conditional statements in Python.",
+        "should_hit": true
+    },
+    {
+        "id": 14,
+        "cached_question": "What is the difference between lists and tuples?",
+        "new_question": "Compare Python lists with tuples.",
+        "should_hit": true
+    },
+    {
+        "id": 15,
+        "cached_question": "How can I add items to a Python list?",
+        "new_question": "How do I append elements to a list in Python?",
+        "should_hit": true
+    },
+    {
+        "id": 16,
+        "cached_question": "What is a Python list?",
+        "new_question": "How do I sort a Python list?",
+        "should_hit": false
+    },
+    {
+        "id": 17,
+        "cached_question": "How do Python dictionaries work?",
+        "new_question": "How do I merge two Python dictionaries?",
+        "should_hit": false
+    },
+    {
+        "id": 18,
+        "cached_question": "What is a tuple in Python?",
+        "new_question": "How can I convert a tuple into a list?",
+        "should_hit": false
+    },
+    {
+        "id": 19,
+        "cached_question": "How do I create a set in Python?",
+        "new_question": "How do I find the intersection of two sets?",
+        "should_hit": false
+    },
+    {
+        "id": 20,
+        "cached_question": "How does a for loop work in Python?",
+        "new_question": "How can I stop a for loop early?",
+        "should_hit": false
+    },
+    {
+        "id": 21,
+        "cached_question": "What is the purpose of the range function?",
+        "new_question": "How do I generate random numbers in Python?",
+        "should_hit": false
+    },
+    {
+        "id": 22,
+        "cached_question": "How do I define a function in Python?",
+        "new_question": "How do I pass arguments to a Python function?",
+        "should_hit": false
+    },
+    {
+        "id": 23,
+        "cached_question": "What are Python docstrings?",
+        "new_question": "How do I access a function's docstring?",
+        "should_hit": false
+    },
+    {
+        "id": 24,
+        "cached_question": "What is indentation in Python?",
+        "new_question": "How do I fix an IndentationError?",
+        "should_hit": false
+    },
+    {
+        "id": 25,
+        "cached_question": "How does a while loop work?",
+        "new_question": "How can I avoid an infinite while loop?",
+        "should_hit": false
+    },
+    {
+        "id": 26,
+        "cached_question": "What is integer division in Python?",
+        "new_question": "How do I calculate the remainder in Python?",
+        "should_hit": false
+    },
+    {
+        "id": 27,
+        "cached_question": "How do if statements work in Python?",
+        "new_question": "How do I write multiple conditions in an if statement?",
+        "should_hit": false
+    },
+    {
+        "id": 28,
+        "cached_question": "What is the difference between lists and tuples?",
+        "new_question": "How do I convert a list into a tuple?",
+        "should_hit": false
+    },
+    {
+        "id": 29,
+        "cached_question": "How can I add items to a Python list?",
+        "new_question": "How do I remove items from a Python list?",
+        "should_hit": false
+    },
+    {
+        "id": 30,
+        "cached_question": "How do I handle errors in Python?",
+        "new_question": "How do I create a custom exception in Python?",
+        "should_hit": false
+    }
+]

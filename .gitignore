@@ -1,0 +1,37 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Backup files
+*backup*.py
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated databases and cache
+data/chroma_db/
+data/cache/
+*.db
+
+# Logs
+*.log
+
+# Backup JSON files
+*backup*.json
+
+data/evaluation/cache_threshold_dataset_v1.json
+data/evaluation/cache_threshold_results_v1.json

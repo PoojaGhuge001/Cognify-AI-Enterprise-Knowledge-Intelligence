@@ -1,0 +1,63 @@
+
+[
+  {
+    "query": "How do I handle errors in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"]
+  },
+  {
+    "query": "What is the difference between syntax errors and exceptions?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"]
+  },
+  {
+    "query": "How does the try except block work?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"]
+  },
+  {
+    "query": "How do Python lists and dictionaries work?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"]
+  },
+  {
+    "query": "How can I use list comprehensions in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"]
+  },
+  {
+    "query": "How do tuples and sets work in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"]
+  },
+  {
+    "query": "How do conditional statements and loops work in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"]
+  },
+  {
+    "query": "How does the range function work in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"]
+  },
+  {
+    "query": "How do I define and call functions in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"]
+  },
+  {
+    "query": "How do I define variables and perform basic operations in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/introduction.html"]
+  },
+  {
+    "query": "How do strings and string slicing work in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/introduction.html"]
+  },
+  {
+    "query": "How can I format strings in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/introduction.html"]
+  },
+  {
+    "query": "How can I iterate over a list with a for loop?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/controlflow.html"]
+  },
+  {
+    "query": "How can I remove items from a Python list?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/datastructures.html"]
+  },
+  {
+    "query": "How can I raise an exception in Python?",
+    "relevant_sources": ["https://docs.python.org/3/tutorial/errors.html"]
+  }
+]
